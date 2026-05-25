@@ -1,0 +1,39 @@
+# --- Secrets / env ---
+.env
+.env.*
+!.env.example
+
+# --- Python ---
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- App data (local runtime artifacts) ---
+data/*.db
+data/*.db-journal
+data/*.log
+data/*.err
+data/*.png
+data/*.jpg
+data/*.jpeg
+data/.paddleocr/
+
+# --- Local dev / debug helpers ---
+_*.py
+*.local.py
+
+# --- Claude Code local state ---
+.claude/
+
+# --- Editors ---
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
